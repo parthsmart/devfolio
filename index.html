@@ -3,65 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Parth Garg’s developer portfolio featuring JeevanSwar, MistakeMemo, and AI Career Navigator.">
+  <meta name="description" content="Browse Parth Garg’s projects in health, developer tools, and education.">
   <meta name="theme-color" content="#142620">
   <title>Parth Garg | Developer Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#about">Skip to content</a>
-  <header class="header">
-    <div class="wrap nav-row">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-row">
       <a class="wordmark" href="#about">Parth Garg<span aria-hidden="true">.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+      <nav aria-label="Portfolio">
+        <ul class="link-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="intro wrap" id="about" aria-labelledby="about-title">
+  <main class="shell" id="main-content" tabindex="-1">
+    <section class="intro" id="about" aria-labelledby="about-title">
       <div>
-        <p class="eyebrow">Student developer</p>
+        <p class="label">Student developer</p>
         <h1 id="about-title">Parth Garg</h1>
       </div>
       <div class="intro-copy">
-        <p>I’m learning web development, data structures, and algorithms. My projects include a Hindi-first medicine diary and a tool for remembering debugging lessons.</p>
-        <a class="intro-link" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+        <p>I’m learning web development, data structures, and algorithms. I build projects that help people keep track of medicine, debug code, and plan what to learn next.</p>
+        <a class="intro-link" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
-    <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+    <section class="projects" id="projects" aria-labelledby="projects-title">
       <h2 id="projects-title">Selected projects</h2>
-      <div class="project-grid">
-        <article class="project">
-          <p class="eyebrow">Health</p>
-          <h3>JeevanSwar</h3>
-          <p>A Hindi-first, voice-enabled medicine diary and daily planner for seniors and their families.</p>
-          <a href="https://github.com/parthsmart/jeevanswar">JeevanSwar on GitHub <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="project">
-          <p class="eyebrow">Developer tools</p>
-          <h3>MistakeMemo</h3>
-          <p>A personal archive for recording debugging mistakes and finding the fix when a similar issue comes up.</p>
-          <a href="https://github.com/parthsmart/Mistake-Memo">MistakeMemo on GitHub <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="project">
-          <p class="eyebrow">Education</p>
-          <h3>AI Career Navigator</h3>
-          <p>A learning roadmap that connects the skills you need for a target role to projects and milestones.</p>
-          <a href="https://github.com/parthsmart/AINAVIGATOR">AI Career Navigator on GitHub <span aria-hidden="true">↗</span></a>
-        </article>
-      </div>
+      <ul class="project-grid" role="list">
+        <li>
+          <article class="project-card" aria-labelledby="jeevanswar-title">
+            <p class="label">Health</p>
+            <h3 id="jeevanswar-title">JeevanSwar</h3>
+            <p>A Hindi-first, voice-enabled medicine diary and daily planner for seniors and their families.</p>
+            <a href="https://github.com/parthsmart/jeevanswar">JeevanSwar on GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li>
+          <article class="project-card" aria-labelledby="mistakememo-title">
+            <p class="label">Developer tools</p>
+            <h3 id="mistakememo-title">MistakeMemo</h3>
+            <p>A personal archive for recording debugging mistakes and finding the fix when a similar issue comes up.</p>
+            <a href="https://github.com/parthsmart/Mistake-Memo">MistakeMemo on GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li>
+          <article class="project-card" aria-labelledby="navigator-title">
+            <p class="label">Education</p>
+            <h3 id="navigator-title">AI Career Navigator</h3>
+            <p>A learning roadmap that connects the skills you need for a target role to projects and milestones.</p>
+            <a href="https://github.com/parthsmart/AINAVIGATOR">AI Career Navigator on GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+      </ul>
     </section>
   </main>
 
-  <footer id="contact">
-    <div class="wrap contact-row">
-      <h2>Contact</h2>
-      <ul class="contact-links">
+  <footer class="site-footer" id="contact" aria-labelledby="contact-title">
+    <div class="shell contact-row">
+      <h2 id="contact-title">Contact</h2>
+      <ul class="link-list">
         <li><a href="mailto:parthgargbaran@gmail.com">Email</a></li>
         <li><a href="https://github.com/parthsmart">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/parth-garg-96787321a/">LinkedIn</a></li>
