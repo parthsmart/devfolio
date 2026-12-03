@@ -5,3 +5,7 @@ A responsive, single-page developer portfolio for Parth Garg. It presents a shor
 ## Run locally
 
 Open `index.html` in your browser. There are no dependencies or build steps.
+
+## Live site
+
+[Open DevFolio on GitHub Pages](https://parthsmart.github.io/devfolio/).
