@@ -36,7 +36,16 @@
     </section>
 
     <section class="projects" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Selected projects</h2>
+      <div class="projects-header">
+        <h2 id="projects-title">Selected projects</h2>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" data-filter="All" aria-pressed="true">All</button>
+          <button type="button" data-filter="Health" aria-pressed="false">Health</button>
+          <button type="button" data-filter="Developer tools" aria-pressed="false">Developer tools</button>
+          <button type="button" data-filter="Education" aria-pressed="false">Education</button>
+        </div>
+      </div>
+      <div id="project-detail" class="project-detail" hidden role="status" aria-live="polite"></div>
       <ul class="project-grid" role="list">
         <li>
           <article class="project-card" aria-labelledby="jeevanswar-title">
@@ -69,6 +78,13 @@
   <footer class="site-footer" id="contact" aria-labelledby="contact-title">
     <div class="shell contact-row">
       <h2 id="contact-title">Contact</h2>
+      <form id="contact-form" class="contact-form" novalidate>
+        <input type="text" name="name" placeholder="Your name" aria-label="Your name" required>
+        <input type="email" name="email" placeholder="Your email" aria-label="Your email" required>
+        <input type="text" name="message" placeholder="Short message" aria-label="Short message" required>
+        <button type="submit">Send</button>
+        <span id="form-status" class="form-status" role="status" aria-live="polite"></span>
+      </form>
       <ul class="link-list">
         <li><a href="mailto:parthgargbaran@gmail.com">Email</a></li>
         <li><a href="https://github.com/parthsmart">GitHub</a></li>
@@ -76,5 +92,6 @@
       </ul>
     </div>
   </footer>
+  <script type="module" src="app.js"></script>
 </body>
 </html>
