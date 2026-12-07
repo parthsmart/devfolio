@@ -173,3 +173,62 @@ h2 {
 
   .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+
+.projects-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter-bar button {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  border-radius: 999px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.filter-bar button[aria-pressed="true"] {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.project-detail {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid currentColor;
+}
+
+.card-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.contact-form input,
+.contact-form button {
+  padding: 0.4rem 0.65rem;
+  font: inherit;
+}
+
+.form-status.error { color: #b91c1c; }
+.form-status.success { color: #15803d; }
